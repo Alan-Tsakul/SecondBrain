@@ -1,0 +1,20 @@
+# Служебные файлы установщика Second Brain
+.secondbrain-installer/
+
+# Временные файлы установщика
+.*.tmp-*
+
+# Системный мусор
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Локальные настройки редакторов
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.vscode/settings.json
+
+# Кэш Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
